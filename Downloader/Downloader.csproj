@@ -1,40 +1,41 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
 
-	<VersionPrefix>2.8</VersionPrefix>
-	<VersionSufix>beta</VersionSufix>
+		<VersionPrefix>2.9</VersionPrefix>
+		<VersionSufix></VersionSufix>
 
-	<Version>$(VersionPrefix)</Version>
-	<FileVersion>$(VersionPrefix)</FileVersion>
-	<AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
-	<InformationalVersion Condition="'$(VersionSufix)' == ''">$(VersionPrefix)</InformationalVersion>
-	<InformationalVersion Condition="'$(VersionSufix)' != ''">$(VersionPrefix)-$(VersionSufix)</InformationalVersion>
-	<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-	  
-	<Authors>Hamed Bonakdar</Authors>
-	<CompanyName>Tizpusoft</CompanyName>
-	<Copyright>© $(CompanyName) $([System.DateTime]::UtcNow.Year) - All Rights Reserved</Copyright>
-	<AssemblyTitleSufix>$([System.DateTime]::UtcNow.ToString(yyyy-MM-dd HH:mm:ss))</AssemblyTitleSufix>
-	<Product>Tizpusoft Downloader</Product>
+		<Version>$(VersionPrefix)</Version>
+		<FileVersion>$(VersionPrefix)</FileVersion>
+		<AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
+		<InformationalVersion Condition="'$(VersionSufix)' == ''">$(VersionPrefix)</InformationalVersion>
+		<InformationalVersion Condition="'$(VersionSufix)' != ''">$(VersionPrefix)-$(VersionSufix)</InformationalVersion>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 
-	<RootNamespace>Downloader</RootNamespace>
+		<Authors>Hamed Bonakdar</Authors>
+		<CompanyName>Tizpusoft</CompanyName>
+		<Copyright>© $(CompanyName) $([System.DateTime]::UtcNow.Year) - All Rights Reserved</Copyright>
+		<AssemblyTitleSufix>v$(InformationalVersion) $([System.DateTime]::UtcNow.ToString(yyyy-MM-dd HH:mm:ss))</AssemblyTitleSufix>
+		<AssemblyName>Downloader</AssemblyName>
+		<AssemblyTitle>$(AssemblyName) $(AssemblyTitleSufix)</AssemblyTitle>
+		<Product>Tizpusoft Downloader</Product>
 
-	<ApplicationIcon>downloader.ico</ApplicationIcon>
-  </PropertyGroup>
+		<RootNamespace>Downloader</RootNamespace>
+		<ApplicationIcon>downloader.ico</ApplicationIcon>
+	</PropertyGroup>
 
-  <ItemGroup>
-    <Content Include="downloader.ico" />
-  </ItemGroup>
+	<ItemGroup>
+		<Content Include="downloader.ico" />
+	</ItemGroup>
 
-  <ItemGroup>
-	  <PackageReference Include="CommandLineParser" Version="2.9.1" />
-	  <PackageReference Include="Serilog" Version="4.3.0" />
-	  <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="CommandLineParser" Version="2.9.1" />
+		<PackageReference Include="Serilog" Version="4.3.0" />
+		<PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+	</ItemGroup>
 
 </Project>
