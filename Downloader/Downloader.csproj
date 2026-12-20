@@ -15,15 +15,16 @@
 		<InformationalVersion Condition="'$(VersionSufix)' != ''">$(Version)-$(VersionSufix)</InformationalVersion>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 
-		<Authors>Hamed Bonakdar</Authors>
-		<CompanyName>Tizpusoft</CompanyName>
-		<Copyright>© $(CompanyName) $([System.DateTime]::UtcNow.Year) - All Rights Reserved</Copyright>
+		<Authors>Mohammad Hamed Bonakdar</Authors>
+		<Company>Tizpusoft</Company>
+		<Copyright>© $(Company) $([System.DateTime]::UtcNow.Year) - All Rights Reserved</Copyright>
 		<AssemblyTitleSufix>v$(InformationalVersion) $([System.DateTime]::UtcNow.ToString(yyyy-MM-dd HH:mm:ss))</AssemblyTitleSufix>
 		<AssemblyName>Downloader</AssemblyName>
 		<AssemblyTitle>$(AssemblyName) $(AssemblyTitleSufix)</AssemblyTitle>
 		<Product>Tizpusoft Downloader</Product>
 
 		<RootNamespace>Downloader</RootNamespace>
+		<Trademark>PrivateProperty_Main</Trademark>
 		<ApplicationIcon>downloader.ico</ApplicationIcon>
 	</PropertyGroup>
 
