@@ -1,18 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Security.Cryptography;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Security.Cryptography;
 
-namespace Downloader;
+namespace Downloader.Model;
 
 public class ContentInfo
 {
     public required string Name { get; set; }
     public required string Hash { get; set; }
     public long Length { get; set; }
-
 
     public static async Task<ContentInfo> CreateAsync(string path)
     {

@@ -1,6 +1,6 @@
 ﻿using CommandLine;
 
-namespace Downloader;
+namespace Downloader.Model;
 
 public class DownloadCommandParameters
 {
