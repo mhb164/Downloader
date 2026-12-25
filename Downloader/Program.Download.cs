@@ -1,8 +1,6 @@
-﻿using CommandLine;
-using Downloader.Model;
+﻿using Downloader.Model;
 using Serilog;
 using System.Diagnostics;
-using System.IO;
 using System.Net.Http.Headers;
 using System.Net.Security;
 using System.Security.Cryptography.X509Certificates;
@@ -15,10 +13,6 @@ internal partial class Program
 {
     private static void HandleWithoutExceptionHandling(DownloadCommandParameters parameters)
     {
-        parameters.Directory = parameters.Directory?.Trim() ?? string.Empty;
-        parameters.Username = parameters.Username?.Trim();
-        parameters.Password = parameters.Password?.Trim();
-
         if (!Directory.Exists(parameters.Directory))
         {
             Log.Error("Downloader {LogTag}> Directory '{Directory}' not found!", parameters.LogTag, parameters.Directory);

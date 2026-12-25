@@ -8,7 +8,7 @@
 
 		<DotNetMajorVersion>11</DotNetMajorVersion>
 		<DotNetBuildVersion>1</DotNetBuildVersion>
-		<Version>$(DotNetMajorVersion).10.$(DotNetBuildVersion)</Version>
+		<Version>$(DotNetMajorVersion).11.$(DotNetBuildVersion)</Version>
 		<FileVersion>$(Version)</FileVersion>
 		<VersionSufix></VersionSufix>
 		<InformationalVersion Condition="'$(VersionSufix)' == ''">$(Version)</InformationalVersion>
@@ -33,7 +33,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="CommandLineParser" Version="2.9.1" />
+		<PackageReference Include="System.CommandLine" Version="3.0.1" />
 		<PackageReference Include="Serilog" Version="4.4.2" />
 		<PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
 	</ItemGroup>
