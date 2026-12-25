@@ -8,12 +8,13 @@
 
 		<DotNetMajorVersion>11</DotNetMajorVersion>
 		<DotNetBuildVersion>1</DotNetBuildVersion>
-		<Version>$(DotNetMajorVersion).11.$(DotNetBuildVersion)</Version>
+		<Version>$(DotNetMajorVersion).12.$(DotNetBuildVersion)</Version>
 		<FileVersion>$(Version)</FileVersion>
 		<VersionSufix></VersionSufix>
 		<InformationalVersion Condition="'$(VersionSufix)' == ''">$(Version)</InformationalVersion>
 		<InformationalVersion Condition="'$(VersionSufix)' != ''">$(Version)-$(VersionSufix)</InformationalVersion>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+		<SatelliteResourceLanguages>en</SatelliteResourceLanguages>
 
 		<Authors>Mohammad Hamed Bonakdar</Authors>
 		<Company>Tizpusoft</Company>
