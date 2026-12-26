@@ -31,7 +31,7 @@ internal partial class Program
             var parameters = new DownloadCommandParameters()
             {
                 LogTag = parseResult.GetValue(logTagOption) ?? Guid.NewGuid().ToString("N").ToUpper(),
-                Directory = parseResult.GetRequiredValue(directoryOption),
+                Directory = parseResult.GetRequiredValue(directoryOption).Trim(),
                 ConcurrentDownloadCount = parseResult.GetRequiredValue(concurrentDownloadCountOption),
                 RetryCount = parseResult.GetRequiredValue(retryCountOption),
                 Username = (parseResult.GetValue(usernameOption) ?? string.Empty).Trim(),

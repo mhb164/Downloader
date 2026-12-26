@@ -8,7 +8,7 @@
 
 		<DotNetMajorVersion>11</DotNetMajorVersion>
 		<DotNetBuildVersion>1</DotNetBuildVersion>
-		<Version>$(DotNetMajorVersion).12.$(DotNetBuildVersion)</Version>
+		<Version>$(DotNetMajorVersion).13.$(DotNetBuildVersion)</Version>
 		<FileVersion>$(Version)</FileVersion>
 		<VersionSufix></VersionSufix>
 		<InformationalVersion Condition="'$(VersionSufix)' == ''">$(Version)</InformationalVersion>
